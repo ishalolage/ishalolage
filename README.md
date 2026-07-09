@@ -51,48 +51,6 @@ Role: AI Intern @ Cloudaeon
 
 ---
 
-# 🌐 Connect With Me
-
-<p align="center">
-<a href="https://linkedin.com/in/ishalolage" target="blank">
-<img src="https://skillicons.dev/icons?i=linkedin" height="50"/>
-</a>
-<a href="https://github.com/ishalolage" target="blank">
-<img src="https://skillicons.dev/icons?i=github" height="50"/>
-</a>
-</p>
-
----
-
-# ⚡ Tech Stack & Tools
-
-<div align="center">
-
-### 👨‍💻 Languages
-<img src="https://skillicons.dev/icons?i=python,mysql"/>
-
-### 🤖 AI / ML / Deep Learning
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="55"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="55"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="55"/>
-
-### 🧠 LLMs, RAG & Transformers
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/huggingface/huggingface-original.svg" width="55"/>
-<img src="https://cdn.simpleicons.org/langchain" height="50"/>
-<img src="https://cdn.simpleicons.org/openai" height="50"/>
-
-### 🌐 Deployment & Development
-<img src="https://skillicons.dev/icons?i=git,github,docker,flask,vscode"/>
-
-### 📊 Data Science & Visualization
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" width="55"/>
-<img src="https://streamlit.io/images/brand/streamlit-logo-secondary-colormark-darktext.png" width="120"/>
-
-</div>
-
----
-
 # 📊 GitHub Analytics
 
 <div align="center">
